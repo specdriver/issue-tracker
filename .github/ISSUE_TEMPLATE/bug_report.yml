@@ -1,0 +1,136 @@
+name: "\U0001F41B Bug Report"
+description: Report a bug or issue with the SpecDriver.ai platform
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        # SpecDriver.ai Bug Report
+
+        Thanks for taking the time to report a bug! Please fill out the information below to help us investigate and resolve the issue.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected Area
+      description: Which part of the SpecDriver platform is affected?
+      options:
+        - Spec Upload / Conversion
+        - GitHub Sync
+        - MCP Endpoint (Claude)
+        - MCP Endpoint (Kiro)
+        - MCP Endpoint (Cursor)
+        - MCP Endpoint (Windsurf)
+        - Dashboard / UI
+        - Authentication / Login
+        - Billing / Tiers
+        - API
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: A clear and concise description of the bug.
+      placeholder: Describe the bug...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Steps to reproduce the behavior.
+      placeholder: |
+        1. Go to '...'
+        2. Click on '...'
+        3. Scroll down to '...'
+        4. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen?
+      placeholder: Describe what you expected...
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behavior
+      description: What actually happened?
+      placeholder: Describe what actually happened...
+    validations:
+      required: true
+
+  - type: input
+    id: spec-format
+    attributes:
+      label: Spec Format (if applicable)
+      description: What spec format were you working with?
+      placeholder: e.g., PRD, RFC, OpenAPI, _sd.spec
+    validations:
+      required: false
+
+  - type: dropdown
+    id: ai-tool
+    attributes:
+      label: AI Tool / MCP Client (if applicable)
+      description: Which AI coding tool were you using when this occurred?
+      options:
+        - N/A
+        - Claude
+        - Kiro
+        - Cursor
+        - Windsurf
+        - Other
+    validations:
+      required: false
+
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Account Tier
+      description: What SpecDriver tier are you on?
+      options:
+        - Free
+        - Pro
+        - Developer
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots / Logs
+      description: If applicable, add screenshots or error logs to help explain the problem.
+      placeholder: Paste screenshots or error messages here...
+    validations:
+      required: false
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Any relevant environment details.
+      placeholder: |
+        - Browser: Chrome 120
+        - OS: macOS 14.2
+        - AI Editor Version: ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context
+      description: Any other context about the problem.
+    validations:
+      required: false
